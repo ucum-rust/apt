@@ -1,0 +1,21 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: ucum-rust
+Label: ucum-rust
+Suite: stable
+Codename: stable
+Date: Mon, 28 Dec 2026 12:35:59 +0000
+Architectures: amd64 arm64
+Components: main
+SHA256:
+ e90912b4fab33e7a6f3e677b3c16e18d4d5a3c8a84383e148c07a4e976ebd3b9 11970 Packages
+ 3341f996241d2fd20dd9b8a21b97d57f828f6f3a8152939c08e69bac65f3ec7e 3021 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYKADkWIQSCvxEfRHBC0UsIr2jSckwaDjFT/QUCazJXsBsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQ0nJMGg4xU/1P0AEAspm+rHRvzTDY6W8izAuF
+R9MOqitrlN40gbdgxD+yb4kBAMFs2bWVD9XEmAmhn2gHKpXUrN+s9AJJ5w66NuVk
+w/gH
+=Tvcu
+-----END PGP SIGNATURE-----

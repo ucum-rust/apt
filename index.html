@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ucum-cli APT Repository</title>
+<style>
+body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 2.5rem auto; padding: 0 1rem; line-height: 1.6; color: #1f2328; }
+pre { background: #f6f8fa; padding: 1rem; border-radius: 6px; overflow-x: auto; font-size: 0.9rem; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+h1, h2 { border-bottom: 1px solid #d0d7de; padding-bottom: 0.3rem; }
+</style>
+</head>
+<body>
+<h1>ucum-cli APT Repository</h1>
+<p>Latest release: <strong>0.4.5</strong> &middot; <a href="ucum-cli.asc">Download GPG Public Key</a></p>
+
+<h2>Quick Install (Debian / Ubuntu)</h2>
+<pre><code>sudo install -d -m 0755 /etc/apt/keyrings
+curl -fsSL https://ucum-rust.github.io/apt/ucum-cli.asc | sudo tee /etc/apt/keyrings/ucum-cli.asc &gt;/dev/null
+sudo chmod 644 /etc/apt/keyrings/ucum-cli.asc
+
+cat &lt;&lt;SOURCES | sudo tee /etc/apt/sources.list.d/ucum-cli.sources &gt;/dev/null
+Types: deb
+URIs: https://ucum-rust.github.io/apt
+Suites: ./
+Signed-By: /etc/apt/keyrings/ucum-cli.asc
+SOURCES
+
+sudo apt update
+sudo apt install ucum</code></pre>
+
+<h2>Available Packages</h2>
+<ul>
+<li><a href="ucum-cli_0.4.5_amd64.deb">ucum-cli_0.4.5_amd64.deb</a></li>
+<li><a href="ucum-cli_0.4.5_arm64.deb">ucum-cli_0.4.5_arm64.deb</a></li>
+</ul>
+</body>
+</html>
