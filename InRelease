@@ -5,7 +5,7 @@ Origin: ucum-rust
 Label: ucum-rust
 Suite: stable
 Codename: stable
-Date: Tue, 29 Dec 2026 20:21:45 +0000
+Date: Thu, 31 Dec 2026 10:42:58 +0000
 Architectures: amd64 arm64
 Components: main
 SHA256:
@@ -13,9 +13,9 @@ SHA256:
  909df932768f5a8c27baf49ec2bbaa1d948a3960efeac60fd259862f328362bb 3385 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQSCvxEfRHBC0UsIr2jSckwaDjFT/QUCazQWWRsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwwLDMACgkQ0nJMGg4xU/30HQD/cecuf7T8o6QzTrm5FYQ8
-9P7tajoR/kiNmHMJgqs8as4BAP8p3y+oce6imCK+xNGwqZeJD1MDBA5085YXotSU
-o1IJ
-=MWND
+iJEEARYKADkWIQSCvxEfRHBC0UsIr2jSckwaDjFT/QUCazYxtBsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQ0nJMGg4xU/2TfwD+IH3K7q0dS1FTagc1xzkv
+kYcnz7RxZpwqFnjt8zfPpFoA/1BfyJFqzhsDxxe4FecJY+Rlec5FDcuXSMjeCqdT
+edIJ
+=5MIK
 -----END PGP SIGNATURE-----
