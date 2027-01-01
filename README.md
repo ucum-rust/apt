@@ -1,6 +1,6 @@
 # ucum APT Repository
 
-Official Debian/Ubuntu APT repository for **ucum** (latest: `0.4.7`).
+Official Debian/Ubuntu APT repository for **ucum** (latest: `0.4.8`).
 
 ## Installation
 
@@ -28,4 +28,6 @@ sudo apt install ucum
 - [ucum_0.4.6_arm64.deb](https://ucum-rust.github.io/apt/ucum_0.4.6_arm64.deb)
 - [ucum_0.4.7_amd64.deb](https://ucum-rust.github.io/apt/ucum_0.4.7_amd64.deb)
 - [ucum_0.4.7_arm64.deb](https://ucum-rust.github.io/apt/ucum_0.4.7_arm64.deb)
+- [ucum_0.4.8_amd64.deb](https://ucum-rust.github.io/apt/ucum_0.4.8_amd64.deb)
+- [ucum_0.4.8_arm64.deb](https://ucum-rust.github.io/apt/ucum_0.4.8_arm64.deb)
 
