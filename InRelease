@@ -5,17 +5,17 @@ Origin: ucum-rust
 Label: ucum-rust
 Suite: stable
 Codename: stable
-Date: Thu, 31 Dec 2026 10:42:58 +0000
+Date: Fri, 01 Jan 2027 07:25:59 +0000
 Architectures: amd64 arm64
 Components: main
 SHA256:
- 4abbd987b6052f82182b76123b4be0a8fe99ba69e0c5cb196971daf070a606e0 23932 Packages
- 909df932768f5a8c27baf49ec2bbaa1d948a3960efeac60fd259862f328362bb 3385 Packages.gz
+ d05279604ed5916c19ae12590a648b4da635680700992ee2aea380d30372033d 36280 Packages
+ 901e65ee6dcd02dad9ce1d05af2a658b417cc23e3de751068892da2e6e7d0e93 3810 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQSCvxEfRHBC0UsIr2jSckwaDjFT/QUCazYxtBsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwwLDMACgkQ0nJMGg4xU/2TfwD+IH3K7q0dS1FTagc1xzkv
-kYcnz7RxZpwqFnjt8zfPpFoA/1BfyJFqzhsDxxe4FecJY+Rlec5FDcuXSMjeCqdT
-edIJ
-=5MIK
+iJEEARYKADkWIQSCvxEfRHBC0UsIr2jSckwaDjFT/QUCazdVCRsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQ0nJMGg4xU/3ADAEAkDjhoTJbxu7+LUkndV2V
+jBa5PrFymjgQNz64oky85zkBAJ3LYw3FMj5g9LfGlust4ZAUgIQf26STOOy1RToc
++nsJ
+=6aq7
 -----END PGP SIGNATURE-----
